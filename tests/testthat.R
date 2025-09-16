@@ -7,6 +7,5 @@
 # * https://testthat.r-lib.org/reference/test_package.html#special-files
 
 library(testthat)
-library(R.Package)
-
-test_check("R.Package")
+library(value.drivers)
+test_check("value.drivers")

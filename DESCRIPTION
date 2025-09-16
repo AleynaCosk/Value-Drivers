@@ -1,18 +1,22 @@
-Package: R.Package
-Title: R Package Template
+Package: value.drivers
+Title: value.drivers Package
 Version: 0.0.1.0000
 Authors@R: 
-    person(given = "Flippie",
-           family = "Coetser",
+    person(given = "Aleyna",
+           family = "Coskun",
            role = c("aut", "cre"),
-           email = "Flippie.Coetser@gmail.com",
+           email = "coskunaleyna98r@gmail.com",
            comment = c(ORCID = "0000-0003-0549-9245"))
-Description: This repository can be used as a boilerplate when creating a new R package.
+Description: This repository is for the R package value.drivers.
 License: file LICENSE
 Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2
+Imports:
+    httr,
+    jsonlite,
+    purrr
 Suggests: 
     testthat (>= 3.0.0),
     uuid
